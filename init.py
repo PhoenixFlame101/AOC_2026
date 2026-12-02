@@ -9,6 +9,7 @@ highest = max((int(d) for d in os.listdir('.') if os.path.isdir(
 os.mkdir(f"{highest}")
 
 with open(f"{highest}/{highest}.py", "w") as f:
+    f.write("#!/usr/bin/env python3\n\n")
     f.write("import sys\n\n")
     f.write(
         "lines = [line.strip() for line in sys.stdin.read().strip().splitlines()]\n")
